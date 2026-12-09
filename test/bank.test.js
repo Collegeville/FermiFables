@@ -8,7 +8,7 @@ const { readFileSync, mkdtempSync, rmSync } = require('node:fs');
 const { join } = require('node:path');
 const { tmpdir } = require('node:os');
 const Fables = require('../fables-core/fables.js');
-const { build, TEMPLATES, REPEAT_AFTER_WEEKS } = require('../tools/build-bank.js');
+const { build, TEMPLATES, LAUNCH_DAY, REPEAT_AFTER_WEEKS } = require('../tools/build-bank.js');
 const { TEMPLATES: FULL, FACTS } = require('../tools/templates.js');
 const { evaluate, rng } = require('../tools/check.js');
 const { buildSite, loadBank } = require('../tools/build-site.js');
@@ -22,10 +22,12 @@ test('the committed bank is exactly what the builder makes, every answer checked
   assert.deepEqual(committed, JSON.parse(JSON.stringify(build().bank)));
 });
 
-test('the bank passes the core checks, with 13 weeks and at least 100 Unlimited', () => {
+test('the bank passes the core checks: launch week from Wednesday, 13 full weeks, and at least 100 Unlimited', () => {
   assert.deepEqual(Fables.validateBank(committed), { ok: true, errors: [] });
-  assert.equal(committed.daily.length, 91);
-  assert.equal(Fables.weekday(committed.daily[0].date), 1, 'daily puzzles start on a Monday');
+  assert.equal(committed.daily[0].date, LAUNCH_DAY, 'daily puzzles start on launch day');
+  assert.equal(committed.daily.length, 5 + 91, 'Wednesday to Sunday, then 13 weeks');
+  assert.equal(Fables.weekday(committed.daily[5].date), 1, 'the full weeks start on a Monday');
+  committed.daily.forEach((p, i) => assert.equal(p.date, Fables.addDays(LAUNCH_DAY, i), `${p.id} date`));
   assert.ok(committed.unlimited.length >= 100);
 });
 
@@ -74,7 +76,7 @@ test('the right answer is first, second, third and last about equally often', ()
 test(`a template comes back in the daily track only after ${REPEAT_AFTER_WEEKS} weeks, no two puzzles are alike, and every concept appears`, () => {
   const lastWeek = new Map();
   committed.daily.forEach((p, i) => {
-    const week = Math.floor(i / 7);
+    const week = Math.floor((i + 2) / 7); // launch week lost its Monday and Tuesday
     if (!p.capstone && lastWeek.has(p.template)) assert.ok(week - lastWeek.get(p.template) > REPEAT_AFTER_WEEKS, `${p.id}: ${p.template} repeats too soon`);
     lastWeek.set(p.template, week);
   });

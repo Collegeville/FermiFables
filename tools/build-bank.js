@@ -21,8 +21,12 @@ const { TEMPLATES: ALL } = require('./templates.js');
 const { check } = require('./check.js');
 
 const SEED = 'fermifables-v1';
-const FIRST_MONDAY = '2026-12-14'; // the Monday after the game goes live
-const WEEKS = 13;
+// The game went live on Wednesday 2026-12-09 (Mike's choice); never change it. The first week is
+// planned from its Monday, and its Monday and Tuesday puzzles are dropped, so launch week runs
+// Wednesday to Sunday and the thirteen full weeks after it start on Monday 2026-12-14.
+const LAUNCH_DAY = '2026-12-09';
+const FIRST_MONDAY = '2026-12-07';
+const WEEKS = 14;
 const REPEAT_AFTER_WEEKS = 2;
 const WEEK_LEVELS = [1, 1, 2, 2, 3, 3];
 const UNLIMITED_PER_TEMPLATE = 4; // and one of each capstone
@@ -83,7 +87,7 @@ function build() {
   weeks.forEach((wk, w) => {
     const made = puzzles.slice(w * 7, w * 7 + 7).map(clean);
     const week = made.map((p, i) => (i === 6 ? { ...p, capstone: true, level: 'capstone' } : { ...p, capstone: false }));
-    daily.push(...Fables.planWeek(week, Fables.addDays(FIRST_MONDAY, 7 * w)));
+    daily.push(...Fables.planWeek(week, Fables.addDays(FIRST_MONDAY, 7 * w)).filter((p) => p.date >= LAUNCH_DAY));
   });
   // Unlimited: by concept, then easiest first, so "next" climbs gently. Capstones are "mixed", level 3.
   const unlimited = puzzles.slice(dailyCount).map(clean).map((p) => (p.level === 4 ? { ...p, level: 3 } : p));
@@ -91,7 +95,7 @@ function build() {
 
   const number = (list, prefix) => Fables.assignSerials(list).map((p) => ({ id: `${prefix}-${String(p.serial).padStart(4, '0')}`, ...p }));
   const bank = {
-    game: 'FermiFables', seed: SEED, generator: 'build-bank.js v1', firstDay: FIRST_MONDAY,
+    game: 'FermiFables', seed: SEED, generator: 'build-bank.js v1', firstDay: LAUNCH_DAY,
     daily: number(daily, 'fe-d'), unlimited: number(unlimited, 'fe-u'),
   };
   // Puzzle versions: compared with the bank being replaced, a puzzle whose content changed goes up one.
@@ -111,7 +115,7 @@ function committedBank() {
   }
 }
 
-module.exports = { build, TEMPLATES, FIRST_MONDAY, WEEKS, REPEAT_AFTER_WEEKS };
+module.exports = { build, TEMPLATES, LAUNCH_DAY, FIRST_MONDAY, WEEKS, REPEAT_AFTER_WEEKS };
 
 if (require.main === module) {
   const { bank, rejected } = build();
