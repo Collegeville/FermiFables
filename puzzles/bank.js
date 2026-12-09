@@ -3,78 +3,10 @@ window.FERMIFABLES_BANK = {
  "game": "FermiFables",
  "seed": "fermifables-v1",
  "generator": "build-bank.js v1",
- "firstDay": "2026-12-14",
+ "firstDay": "2026-12-09",
  "daily": [
   {
    "id": "fe-d-0001",
-   "template": "typing",
-   "concept": "time",
-   "level": 1,
-   "title": "Typing it up",
-   "prompt": "About how many hours of steady typing does it take to type a 400,000-word encyclopedia volume from a printed copy?",
-   "choices": [
-    "About 1 hour",
-    "About 10 hours",
-    "About 100 hours",
-    "About 1,000 hours"
-   ],
-   "answer": 2,
-   "explanation": "Most people type 26 to 43 words a minute. Minutes = 400,000 words ÷ words a minute, and hours = minutes ÷ 60. That gives 160 to 260 hours: about 100 hours. About 1 hour: answering in weeks of round-the-clock typing. About 10 hours: treating the speed as words a second. About 1,000 hours: counting letters (about 6 to a word) instead of words.",
-   "moral": "A rate per minute gives minutes; the last step to hours is the one people skip.",
-   "learnMore": [
-    {
-     "text": "Words per minute, Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Words_per_minute"
-    }
-   ],
-   "difficultyInputs": {
-    "level": 1,
-    "steps": 2,
-    "size": 2
-   },
-   "difficulty": 3.5,
-   "seed": "w0-1:0",
-   "capstone": false,
-   "date": "2026-12-14",
-   "serial": 1,
-   "puzzleVersion": 1
-  },
-  {
-   "id": "fe-d-0002",
-   "template": "heartbeats",
-   "concept": "everyday",
-   "level": 1,
-   "title": "Heartbeats",
-   "prompt": "About how many times does a resting heart beat in a 4-hour drive?",
-   "choices": [
-    "About 100 heartbeats",
-    "About 10,000 heartbeats",
-    "About 1 million heartbeats",
-    "About 100 million heartbeats"
-   ],
-   "answer": 1,
-   "explanation": "A resting heart beats 60 to 100 times a minute. Four hours is 4 × 60 = 240 minutes. Beats = beats a minute × minutes. That gives 14,000 to 24,000 heartbeats: about 10,000 heartbeats. About 100 heartbeats: counting hours instead of minutes. About 1 million heartbeats: treating the rate as beats a second. About 100 million heartbeats: answering for a whole year.",
-   "moral": "Turn every rate and every stretch of time into the same unit before you multiply.",
-   "learnMore": [
-    {
-     "text": "Heart rate, Wikipedia (citing the American Heart Association)",
-     "url": "https://en.wikipedia.org/wiki/Heart_rate"
-    }
-   ],
-   "difficultyInputs": {
-    "level": 1,
-    "steps": 2,
-    "size": 4
-   },
-   "difficulty": 4,
-   "seed": "w0-0:0",
-   "capstone": false,
-   "date": "2026-12-15",
-   "serial": 2,
-   "puzzleVersion": 1
-  },
-  {
-   "id": "fe-d-0003",
    "template": "download",
    "concept": "data",
    "level": 2,
@@ -97,12 +29,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 5.75,
    "seed": "w0-2:0",
    "capstone": false,
-   "date": "2026-12-16",
-   "serial": 3,
+   "date": "2026-12-09",
+   "serial": 1,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0004",
+   "id": "fe-d-0002",
    "template": "electric-bill",
    "concept": "money",
    "level": 2,
@@ -131,12 +63,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 7.25,
    "seed": "w0-3:1",
    "capstone": false,
-   "date": "2026-12-17",
-   "serial": 4,
+   "date": "2026-12-10",
+   "serial": 2,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0005",
+   "id": "fe-d-0003",
    "template": "crowd",
    "concept": "science",
    "level": 3,
@@ -159,12 +91,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 7.5,
    "seed": "w0-5:0",
    "capstone": false,
-   "date": "2026-12-18",
-   "serial": 5,
+   "date": "2026-12-11",
+   "serial": 3,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0006",
+   "id": "fe-d-0004",
    "template": "molecules",
    "concept": "science",
    "level": 3,
@@ -197,12 +129,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 14,
    "seed": "w0-4:0",
    "capstone": false,
-   "date": "2026-12-19",
-   "serial": 6,
+   "date": "2026-12-12",
+   "serial": 4,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0007",
+   "id": "fe-d-0005",
    "template": "cap-lifetime",
    "concept": "mixed",
    "level": "capstone",
@@ -231,12 +163,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 12.25,
    "seed": "w0-cap:0",
    "capstone": true,
-   "date": "2026-12-20",
-   "serial": 7,
+   "date": "2026-12-13",
+   "serial": 5,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0008",
+   "id": "fe-d-0006",
    "template": "walk-time",
    "concept": "everyday",
    "level": 1,
@@ -265,12 +197,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 4,
    "seed": "w1-0:3",
    "capstone": false,
-   "date": "2026-12-21",
-   "serial": 8,
+   "date": "2026-12-14",
+   "serial": 6,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0009",
+   "id": "fe-d-0007",
    "template": "streaming",
    "concept": "data",
    "level": 1,
@@ -299,12 +231,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 4.25,
    "seed": "w1-1:0",
    "capstone": false,
-   "date": "2026-12-22",
-   "serial": 9,
+   "date": "2026-12-15",
+   "serial": 7,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0010",
+   "id": "fe-d-0008",
    "template": "saving",
    "concept": "money",
    "level": 2,
@@ -327,12 +259,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 6.25,
    "seed": "w1-3:0",
    "capstone": false,
-   "date": "2026-12-23",
-   "serial": 10,
+   "date": "2026-12-16",
+   "serial": 8,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0011",
+   "id": "fe-d-0009",
    "template": "commute",
    "concept": "time",
    "level": 2,
@@ -355,12 +287,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 6.5,
    "seed": "w1-2:0",
    "capstone": false,
-   "date": "2026-12-24",
-   "serial": 11,
+   "date": "2026-12-17",
+   "serial": 9,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0012",
+   "id": "fe-d-0010",
    "template": "backup",
    "concept": "data",
    "level": 3,
@@ -383,12 +315,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 8,
    "seed": "w1-5:0",
    "capstone": false,
-   "date": "2026-12-25",
-   "serial": 12,
+   "date": "2026-12-18",
+   "serial": 10,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0013",
+   "id": "fe-d-0011",
    "template": "fuel-city",
    "concept": "money",
    "level": 3,
@@ -421,12 +353,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 8.75,
    "seed": "w1-4:2",
    "capstone": false,
-   "date": "2026-12-26",
-   "serial": 13,
+   "date": "2026-12-19",
+   "serial": 11,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0014",
+   "id": "fe-d-0012",
    "template": "cap-walk-moon",
    "concept": "mixed",
    "level": "capstone",
@@ -459,12 +391,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 10.75,
    "seed": "w1-cap:1",
    "capstone": true,
-   "date": "2026-12-27",
-   "serial": 14,
+   "date": "2026-12-20",
+   "serial": 12,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0015",
+   "id": "fe-d-0013",
    "template": "thunder",
    "concept": "science",
    "level": 1,
@@ -493,12 +425,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 3.5,
    "seed": "w2-1:0",
    "capstone": false,
-   "date": "2026-12-28",
-   "serial": 15,
+   "date": "2026-12-21",
+   "serial": 13,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0016",
+   "id": "fe-d-0014",
    "template": "coffee",
    "concept": "money",
    "level": 1,
@@ -521,12 +453,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 3.75,
    "seed": "w2-0:0",
    "capstone": false,
-   "date": "2026-12-29",
-   "serial": 16,
+   "date": "2026-12-22",
+   "serial": 14,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0017",
+   "id": "fe-d-0015",
    "template": "photos",
    "concept": "data",
    "level": 2,
@@ -549,12 +481,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 6,
    "seed": "w2-3:0",
    "capstone": false,
-   "date": "2026-12-30",
-   "serial": 17,
+   "date": "2026-12-23",
+   "serial": 15,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0018",
+   "id": "fe-d-0016",
    "template": "shower",
    "concept": "everyday",
    "level": 2,
@@ -583,12 +515,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 6.75,
    "seed": "w2-2:0",
    "capstone": false,
-   "date": "2026-12-31",
-   "serial": 18,
+   "date": "2026-12-24",
+   "serial": 16,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0019",
+   "id": "fe-d-0017",
    "template": "render",
    "concept": "time",
    "level": 3,
@@ -611,12 +543,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 8.5,
    "seed": "w2-4:0",
    "capstone": false,
-   "date": "2027-01-01",
-   "serial": 19,
+   "date": "2026-12-25",
+   "serial": 17,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0020",
+   "id": "fe-d-0018",
    "template": "walk-earth",
    "concept": "time",
    "level": 3,
@@ -649,12 +581,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 8.75,
    "seed": "w2-5:0",
    "capstone": false,
-   "date": "2027-01-02",
-   "serial": 20,
+   "date": "2026-12-26",
+   "serial": 18,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0021",
+   "id": "fe-d-0019",
    "template": "cap-showers",
    "concept": "mixed",
    "level": "capstone",
@@ -687,12 +619,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 13,
    "seed": "w2-cap:0",
    "capstone": true,
-   "date": "2027-01-03",
-   "serial": 21,
+   "date": "2026-12-27",
+   "serial": 19,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0022",
+   "id": "fe-d-0020",
    "template": "reading",
    "concept": "time",
    "level": 1,
@@ -721,12 +653,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 3.75,
    "seed": "w3-0:0",
    "capstone": false,
-   "date": "2027-01-04",
-   "serial": 22,
+   "date": "2026-12-28",
+   "serial": 20,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0023",
+   "id": "fe-d-0021",
    "template": "heartbeats",
    "concept": "everyday",
    "level": 1,
@@ -755,12 +687,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 4.75,
    "seed": "w3-1:1",
    "capstone": false,
-   "date": "2027-01-05",
-   "serial": 23,
+   "date": "2026-12-29",
+   "serial": 21,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0024",
+   "id": "fe-d-0022",
    "template": "light",
    "concept": "science",
    "level": 2,
@@ -793,12 +725,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 5.5,
    "seed": "w3-2:0",
    "capstone": false,
-   "date": "2027-01-06",
-   "serial": 24,
+   "date": "2026-12-30",
+   "serial": 22,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0025",
+   "id": "fe-d-0023",
    "template": "download",
    "concept": "data",
    "level": 2,
@@ -821,12 +753,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 6.25,
    "seed": "w3-3:0",
    "capstone": false,
-   "date": "2027-01-07",
-   "serial": 25,
+   "date": "2026-12-31",
+   "serial": 23,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0026",
+   "id": "fe-d-0024",
    "template": "everyone-gives",
    "concept": "money",
    "level": 3,
@@ -855,12 +787,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 9.75,
    "seed": "w3-4:1",
    "capstone": false,
-   "date": "2027-01-08",
-   "serial": 26,
+   "date": "2027-01-01",
+   "serial": 24,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0027",
+   "id": "fe-d-0025",
    "template": "molecules",
    "concept": "science",
    "level": 3,
@@ -893,12 +825,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 15.5,
    "seed": "w3-5:0",
    "capstone": false,
-   "date": "2027-01-09",
-   "serial": 27,
+   "date": "2027-01-02",
+   "serial": 25,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0028",
+   "id": "fe-d-0026",
    "template": "cap-library",
    "concept": "mixed",
    "level": "capstone",
@@ -927,12 +859,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 10.5,
    "seed": "w3-cap:0",
    "capstone": true,
-   "date": "2027-01-10",
-   "serial": 28,
+   "date": "2027-01-03",
+   "serial": 26,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0029",
+   "id": "fe-d-0027",
    "template": "typing",
    "concept": "time",
    "level": 1,
@@ -961,12 +893,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 3.5,
    "seed": "w4-0:0",
    "capstone": false,
-   "date": "2027-01-11",
-   "serial": 29,
+   "date": "2027-01-04",
+   "serial": 27,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0030",
+   "id": "fe-d-0028",
    "template": "walk-time",
    "concept": "everyday",
    "level": 1,
@@ -995,12 +927,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 4,
    "seed": "w4-1:0",
    "capstone": false,
-   "date": "2027-01-12",
-   "serial": 30,
+   "date": "2027-01-05",
+   "serial": 28,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0031",
+   "id": "fe-d-0029",
    "template": "electric-bill",
    "concept": "money",
    "level": 2,
@@ -1029,12 +961,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 6.25,
    "seed": "w4-3:1",
    "capstone": false,
-   "date": "2027-01-13",
-   "serial": 31,
+   "date": "2027-01-06",
+   "serial": 29,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0032",
+   "id": "fe-d-0030",
    "template": "tiles",
    "concept": "science",
    "level": 2,
@@ -1057,12 +989,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 7,
    "seed": "w4-2:1",
    "capstone": false,
-   "date": "2027-01-14",
-   "serial": 32,
+   "date": "2027-01-07",
+   "serial": 30,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0033",
+   "id": "fe-d-0031",
    "template": "crowd",
    "concept": "science",
    "level": 3,
@@ -1085,12 +1017,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 7.75,
    "seed": "w4-5:0",
    "capstone": false,
-   "date": "2027-01-15",
-   "serial": 33,
+   "date": "2027-01-08",
+   "serial": 31,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0034",
+   "id": "fe-d-0032",
    "template": "backup",
    "concept": "data",
    "level": 3,
@@ -1113,12 +1045,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 8.25,
    "seed": "w4-4:0",
    "capstone": false,
-   "date": "2027-01-16",
-   "serial": 34,
+   "date": "2027-01-09",
+   "serial": 32,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0035",
+   "id": "fe-d-0033",
    "template": "cap-lifetime",
    "concept": "mixed",
    "level": "capstone",
@@ -1147,12 +1079,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 12.25,
    "seed": "w4-cap:0",
    "capstone": true,
-   "date": "2027-01-17",
-   "serial": 35,
+   "date": "2027-01-10",
+   "serial": 33,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0036",
+   "id": "fe-d-0034",
    "template": "coffee",
    "concept": "money",
    "level": 1,
@@ -1175,12 +1107,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 3.75,
    "seed": "w5-1:0",
    "capstone": false,
-   "date": "2027-01-18",
-   "serial": 36,
+   "date": "2027-01-11",
+   "serial": 34,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0037",
+   "id": "fe-d-0035",
    "template": "streaming",
    "concept": "data",
    "level": 1,
@@ -1209,12 +1141,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 4.25,
    "seed": "w5-0:0",
    "capstone": false,
-   "date": "2027-01-19",
-   "serial": 37,
+   "date": "2027-01-12",
+   "serial": 35,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0038",
+   "id": "fe-d-0036",
    "template": "commute",
    "concept": "time",
    "level": 2,
@@ -1237,12 +1169,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 6.25,
    "seed": "w5-3:0",
    "capstone": false,
-   "date": "2027-01-20",
-   "serial": 38,
+   "date": "2027-01-13",
+   "serial": 36,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0039",
+   "id": "fe-d-0037",
    "template": "breaths",
    "concept": "everyday",
    "level": 2,
@@ -1271,12 +1203,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 7.25,
    "seed": "w5-2:0",
    "capstone": false,
-   "date": "2027-01-21",
-   "serial": 39,
+   "date": "2027-01-14",
+   "serial": 37,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0040",
+   "id": "fe-d-0038",
    "template": "render",
    "concept": "time",
    "level": 3,
@@ -1299,12 +1231,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 8.25,
    "seed": "w5-5:1",
    "capstone": false,
-   "date": "2027-01-22",
-   "serial": 40,
+   "date": "2027-01-15",
+   "serial": 38,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0041",
+   "id": "fe-d-0039",
    "template": "fuel-city",
    "concept": "money",
    "level": 3,
@@ -1337,12 +1269,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 9.5,
    "seed": "w5-4:3",
    "capstone": false,
-   "date": "2027-01-23",
-   "serial": 41,
+   "date": "2027-01-16",
+   "serial": 39,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0042",
+   "id": "fe-d-0040",
    "template": "cap-walk-moon",
    "concept": "mixed",
    "level": "capstone",
@@ -1375,12 +1307,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 11,
    "seed": "w5-cap:0",
    "capstone": true,
-   "date": "2027-01-24",
-   "serial": 42,
+   "date": "2027-01-17",
+   "serial": 40,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0043",
+   "id": "fe-d-0041",
    "template": "thunder",
    "concept": "science",
    "level": 1,
@@ -1409,12 +1341,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 3.25,
    "seed": "w6-0:0",
    "capstone": false,
-   "date": "2027-01-25",
-   "serial": 43,
+   "date": "2027-01-18",
+   "serial": 41,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0044",
+   "id": "fe-d-0042",
    "template": "heartbeats",
    "concept": "everyday",
    "level": 1,
@@ -1443,12 +1375,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 4,
    "seed": "w6-1:1",
    "capstone": false,
-   "date": "2027-01-26",
-   "serial": 44,
+   "date": "2027-01-19",
+   "serial": 42,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0045",
+   "id": "fe-d-0043",
    "template": "photos",
    "concept": "data",
    "level": 2,
@@ -1471,12 +1403,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 6,
    "seed": "w6-3:0",
    "capstone": false,
-   "date": "2027-01-27",
-   "serial": 45,
+   "date": "2027-01-20",
+   "serial": 43,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0046",
+   "id": "fe-d-0044",
    "template": "saving",
    "concept": "money",
    "level": 2,
@@ -1499,12 +1431,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 7,
    "seed": "w6-2:0",
    "capstone": false,
-   "date": "2027-01-28",
-   "serial": 46,
+   "date": "2027-01-21",
+   "serial": 44,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0047",
+   "id": "fe-d-0045",
    "template": "walk-earth",
    "concept": "time",
    "level": 3,
@@ -1537,12 +1469,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 8.75,
    "seed": "w6-4:0",
    "capstone": false,
-   "date": "2027-01-29",
-   "serial": 47,
+   "date": "2027-01-22",
+   "serial": 45,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0048",
+   "id": "fe-d-0046",
    "template": "molecules",
    "concept": "science",
    "level": 3,
@@ -1575,12 +1507,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 13.25,
    "seed": "w6-5:0",
    "capstone": false,
-   "date": "2027-01-30",
-   "serial": 48,
+   "date": "2027-01-23",
+   "serial": 46,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0049",
+   "id": "fe-d-0047",
    "template": "cap-showers",
    "concept": "mixed",
    "level": "capstone",
@@ -1613,12 +1545,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 13.5,
    "seed": "w6-cap:0",
    "capstone": true,
-   "date": "2027-01-31",
-   "serial": 49,
+   "date": "2027-01-24",
+   "serial": 47,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0050",
+   "id": "fe-d-0048",
    "template": "reading",
    "concept": "time",
    "level": 1,
@@ -1647,12 +1579,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 3.75,
    "seed": "w7-0:0",
    "capstone": false,
-   "date": "2027-02-01",
-   "serial": 50,
+   "date": "2027-01-25",
+   "serial": 48,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0051",
+   "id": "fe-d-0049",
    "template": "walk-time",
    "concept": "everyday",
    "level": 1,
@@ -1681,12 +1613,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 4,
    "seed": "w7-1:0",
    "capstone": false,
-   "date": "2027-02-02",
-   "serial": 51,
+   "date": "2027-01-26",
+   "serial": 49,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0052",
+   "id": "fe-d-0050",
    "template": "light",
    "concept": "science",
    "level": 2,
@@ -1719,12 +1651,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 5.25,
    "seed": "w7-3:0",
    "capstone": false,
-   "date": "2027-02-03",
-   "serial": 52,
+   "date": "2027-01-27",
+   "serial": 50,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0053",
+   "id": "fe-d-0051",
    "template": "download",
    "concept": "data",
    "level": 2,
@@ -1747,12 +1679,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 5.75,
    "seed": "w7-2:0",
    "capstone": false,
-   "date": "2027-02-04",
-   "serial": 53,
+   "date": "2027-01-28",
+   "serial": 51,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0054",
+   "id": "fe-d-0052",
    "template": "crowd",
    "concept": "science",
    "level": 3,
@@ -1775,12 +1707,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 7.75,
    "seed": "w7-5:0",
    "capstone": false,
-   "date": "2027-02-05",
-   "serial": 54,
+   "date": "2027-01-29",
+   "serial": 52,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0055",
+   "id": "fe-d-0053",
    "template": "everyone-gives",
    "concept": "money",
    "level": 3,
@@ -1809,12 +1741,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 9.5,
    "seed": "w7-4:2",
    "capstone": false,
-   "date": "2027-02-06",
-   "serial": 55,
+   "date": "2027-01-30",
+   "serial": 53,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0056",
+   "id": "fe-d-0054",
    "template": "cap-library",
    "concept": "mixed",
    "level": "capstone",
@@ -1843,12 +1775,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 10.5,
    "seed": "w7-cap:0",
    "capstone": true,
-   "date": "2027-02-07",
-   "serial": 56,
+   "date": "2027-01-31",
+   "serial": 54,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0057",
+   "id": "fe-d-0055",
    "template": "typing",
    "concept": "time",
    "level": 1,
@@ -1877,12 +1809,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 3.5,
    "seed": "w8-0:1",
    "capstone": false,
-   "date": "2027-02-08",
-   "serial": 57,
+   "date": "2027-02-01",
+   "serial": 55,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0058",
+   "id": "fe-d-0056",
    "template": "streaming",
    "concept": "data",
    "level": 1,
@@ -1911,12 +1843,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 4.25,
    "seed": "w8-1:0",
    "capstone": false,
-   "date": "2027-02-09",
-   "serial": 58,
+   "date": "2027-02-02",
+   "serial": 56,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0059",
+   "id": "fe-d-0057",
    "template": "hair",
    "concept": "everyday",
    "level": 2,
@@ -1945,12 +1877,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 5.5,
    "seed": "w8-2:2",
    "capstone": false,
-   "date": "2027-02-10",
-   "serial": 59,
+   "date": "2027-02-03",
+   "serial": 57,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0060",
+   "id": "fe-d-0058",
    "template": "electric-bill",
    "concept": "money",
    "level": 2,
@@ -1979,12 +1911,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 6.5,
    "seed": "w8-3:0",
    "capstone": false,
-   "date": "2027-02-11",
-   "serial": 60,
+   "date": "2027-02-04",
+   "serial": 58,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0061",
+   "id": "fe-d-0059",
    "template": "backup",
    "concept": "data",
    "level": 3,
@@ -2007,12 +1939,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 8.5,
    "seed": "w8-4:0",
    "capstone": false,
-   "date": "2027-02-12",
-   "serial": 61,
+   "date": "2027-02-05",
+   "serial": 59,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0062",
+   "id": "fe-d-0060",
    "template": "fuel-city",
    "concept": "money",
    "level": 3,
@@ -2045,12 +1977,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 8.75,
    "seed": "w8-5:2",
    "capstone": false,
-   "date": "2027-02-13",
-   "serial": 62,
+   "date": "2027-02-06",
+   "serial": 60,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0063",
+   "id": "fe-d-0061",
    "template": "cap-lifetime",
    "concept": "mixed",
    "level": "capstone",
@@ -2079,12 +2011,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 12.25,
    "seed": "w8-cap:0",
    "capstone": true,
-   "date": "2027-02-14",
-   "serial": 63,
+   "date": "2027-02-07",
+   "serial": 61,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0064",
+   "id": "fe-d-0062",
    "template": "coffee",
    "concept": "money",
    "level": 1,
@@ -2107,12 +2039,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 3.75,
    "seed": "w9-0:0",
    "capstone": false,
-   "date": "2027-02-15",
-   "serial": 64,
+   "date": "2027-02-08",
+   "serial": 62,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0065",
+   "id": "fe-d-0063",
    "template": "heartbeats",
    "concept": "everyday",
    "level": 1,
@@ -2141,12 +2073,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 4.25,
    "seed": "w9-1:0",
    "capstone": false,
-   "date": "2027-02-16",
-   "serial": 65,
+   "date": "2027-02-09",
+   "serial": 63,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0066",
+   "id": "fe-d-0064",
    "template": "tiles",
    "concept": "science",
    "level": 2,
@@ -2169,12 +2101,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 6.25,
    "seed": "w9-2:1",
    "capstone": false,
-   "date": "2027-02-17",
-   "serial": 66,
+   "date": "2027-02-10",
+   "serial": 64,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0067",
+   "id": "fe-d-0065",
    "template": "commute",
    "concept": "time",
    "level": 2,
@@ -2197,12 +2129,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 6.5,
    "seed": "w9-3:0",
    "capstone": false,
-   "date": "2027-02-18",
-   "serial": 67,
+   "date": "2027-02-11",
+   "serial": 65,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0068",
+   "id": "fe-d-0066",
    "template": "render",
    "concept": "time",
    "level": 3,
@@ -2225,12 +2157,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 8.5,
    "seed": "w9-4:0",
    "capstone": false,
-   "date": "2027-02-19",
-   "serial": 68,
+   "date": "2027-02-12",
+   "serial": 66,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0069",
+   "id": "fe-d-0067",
    "template": "molecules",
    "concept": "science",
    "level": 3,
@@ -2263,12 +2195,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 13.75,
    "seed": "w9-5:0",
    "capstone": false,
-   "date": "2027-02-20",
-   "serial": 69,
+   "date": "2027-02-13",
+   "serial": 67,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0070",
+   "id": "fe-d-0068",
    "template": "cap-walk-moon",
    "concept": "mixed",
    "level": "capstone",
@@ -2301,12 +2233,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 10.75,
    "seed": "w9-cap:0",
    "capstone": true,
-   "date": "2027-02-21",
-   "serial": 70,
+   "date": "2027-02-14",
+   "serial": 68,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0071",
+   "id": "fe-d-0069",
    "template": "thunder",
    "concept": "science",
    "level": 1,
@@ -2335,12 +2267,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 3,
    "seed": "w10-0:1",
    "capstone": false,
-   "date": "2027-02-22",
-   "serial": 71,
+   "date": "2027-02-15",
+   "serial": 69,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0072",
+   "id": "fe-d-0070",
    "template": "walk-time",
    "concept": "everyday",
    "level": 1,
@@ -2369,12 +2301,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 3.75,
    "seed": "w10-1:0",
    "capstone": false,
-   "date": "2027-02-23",
-   "serial": 72,
+   "date": "2027-02-16",
+   "serial": 70,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0073",
+   "id": "fe-d-0071",
    "template": "photos",
    "concept": "data",
    "level": 2,
@@ -2397,12 +2329,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 6,
    "seed": "w10-2:0",
    "capstone": false,
-   "date": "2027-02-24",
-   "serial": 73,
+   "date": "2027-02-17",
+   "serial": 71,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0074",
+   "id": "fe-d-0072",
    "template": "saving",
    "concept": "money",
    "level": 2,
@@ -2425,12 +2357,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 6.75,
    "seed": "w10-3:0",
    "capstone": false,
-   "date": "2027-02-25",
-   "serial": 74,
+   "date": "2027-02-18",
+   "serial": 72,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0075",
+   "id": "fe-d-0073",
    "template": "crowd",
    "concept": "science",
    "level": 3,
@@ -2453,12 +2385,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 7.5,
    "seed": "w10-5:2",
    "capstone": false,
-   "date": "2027-02-26",
-   "serial": 75,
+   "date": "2027-02-19",
+   "serial": 73,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0076",
+   "id": "fe-d-0074",
    "template": "walk-earth",
    "concept": "time",
    "level": 3,
@@ -2491,12 +2423,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 8.75,
    "seed": "w10-4:0",
    "capstone": false,
-   "date": "2027-02-27",
-   "serial": 76,
+   "date": "2027-02-20",
+   "serial": 74,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0077",
+   "id": "fe-d-0075",
    "template": "cap-showers",
    "concept": "mixed",
    "level": "capstone",
@@ -2529,12 +2461,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 13.75,
    "seed": "w10-cap:0",
    "capstone": true,
-   "date": "2027-02-28",
-   "serial": 77,
+   "date": "2027-02-21",
+   "serial": 75,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0078",
+   "id": "fe-d-0076",
    "template": "reading",
    "concept": "time",
    "level": 1,
@@ -2563,12 +2495,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 3.75,
    "seed": "w11-0:0",
    "capstone": false,
-   "date": "2027-03-01",
-   "serial": 78,
+   "date": "2027-02-22",
+   "serial": 76,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0079",
+   "id": "fe-d-0077",
    "template": "streaming",
    "concept": "data",
    "level": 1,
@@ -2597,12 +2529,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 4,
    "seed": "w11-1:0",
    "capstone": false,
-   "date": "2027-03-02",
-   "serial": 79,
+   "date": "2027-02-23",
+   "serial": 77,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0080",
+   "id": "fe-d-0078",
    "template": "light",
    "concept": "science",
    "level": 2,
@@ -2635,12 +2567,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 5,
    "seed": "w11-3:0",
    "capstone": false,
-   "date": "2027-03-03",
-   "serial": 80,
+   "date": "2027-02-24",
+   "serial": 78,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0081",
+   "id": "fe-d-0079",
    "template": "shower",
    "concept": "everyday",
    "level": 2,
@@ -2669,12 +2601,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 6.5,
    "seed": "w11-2:0",
    "capstone": false,
-   "date": "2027-03-04",
-   "serial": 81,
+   "date": "2027-02-25",
+   "serial": 79,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0082",
+   "id": "fe-d-0080",
    "template": "fuel-city",
    "concept": "money",
    "level": 3,
@@ -2707,12 +2639,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 9.5,
    "seed": "w11-5:4",
    "capstone": false,
-   "date": "2027-03-05",
-   "serial": 82,
+   "date": "2027-02-26",
+   "serial": 80,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0083",
+   "id": "fe-d-0081",
    "template": "everyone-gives",
    "concept": "money",
    "level": 3,
@@ -2741,12 +2673,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 10.5,
    "seed": "w11-4:0",
    "capstone": false,
-   "date": "2027-03-06",
-   "serial": 83,
+   "date": "2027-02-27",
+   "serial": 81,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0084",
+   "id": "fe-d-0082",
    "template": "cap-library",
    "concept": "mixed",
    "level": "capstone",
@@ -2775,12 +2707,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 11.25,
    "seed": "w11-cap:0",
    "capstone": true,
-   "date": "2027-03-07",
-   "serial": 84,
+   "date": "2027-02-28",
+   "serial": 82,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0085",
+   "id": "fe-d-0083",
    "template": "typing",
    "concept": "time",
    "level": 1,
@@ -2809,12 +2741,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 3.25,
    "seed": "w12-0:0",
    "capstone": false,
-   "date": "2027-03-08",
-   "serial": 85,
+   "date": "2027-03-01",
+   "serial": 83,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0086",
+   "id": "fe-d-0084",
    "template": "heartbeats",
    "concept": "everyday",
    "level": 1,
@@ -2843,12 +2775,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 4.5,
    "seed": "w12-1:2",
    "capstone": false,
-   "date": "2027-03-09",
-   "serial": 86,
+   "date": "2027-03-02",
+   "serial": 84,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0087",
+   "id": "fe-d-0085",
    "template": "download",
    "concept": "data",
    "level": 2,
@@ -2871,12 +2803,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 5.75,
    "seed": "w12-2:0",
    "capstone": false,
-   "date": "2027-03-10",
-   "serial": 87,
+   "date": "2027-03-03",
+   "serial": 85,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0088",
+   "id": "fe-d-0086",
    "template": "electric-bill",
    "concept": "money",
    "level": 2,
@@ -2905,12 +2837,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 6.5,
    "seed": "w12-3:0",
    "capstone": false,
-   "date": "2027-03-11",
-   "serial": 88,
+   "date": "2027-03-04",
+   "serial": 86,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0089",
+   "id": "fe-d-0087",
    "template": "backup",
    "concept": "data",
    "level": 3,
@@ -2933,12 +2865,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 8.25,
    "seed": "w12-5:0",
    "capstone": false,
-   "date": "2027-03-12",
-   "serial": 89,
+   "date": "2027-03-05",
+   "serial": 87,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0090",
+   "id": "fe-d-0088",
    "template": "molecules",
    "concept": "science",
    "level": 3,
@@ -2971,12 +2903,12 @@ window.FERMIFABLES_BANK = {
    "difficulty": 14.75,
    "seed": "w12-4:0",
    "capstone": false,
-   "date": "2027-03-13",
-   "serial": 90,
+   "date": "2027-03-06",
+   "serial": 88,
    "puzzleVersion": 1
   },
   {
-   "id": "fe-d-0091",
+   "id": "fe-d-0089",
    "template": "cap-lifetime",
    "concept": "mixed",
    "level": "capstone",
@@ -3005,8 +2937,226 @@ window.FERMIFABLES_BANK = {
    "difficulty": 12.25,
    "seed": "w12-cap:1",
    "capstone": true,
-   "date": "2027-03-14",
+   "date": "2027-03-07",
+   "serial": 89,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "fe-d-0090",
+   "template": "coffee",
+   "concept": "money",
+   "level": 1,
+   "title": "The coffee habit",
+   "prompt": "A coffee costs $3, bought every workday. About how much is that over 5 years?",
+   "choices": [
+    "About $10",
+    "About $100",
+    "About $1,000",
+    "About $10,000"
+   ],
+   "answer": 3,
+   "explanation": "That is 5 coffees a week, and a year has 52 weeks. Cost = $3 × 5 × 52 × 5. That gives $3,900: about $10,000. On a power-of-ten scale the halfway point between $1,000 and $10,000 is about $3,200, so this rounds up. About $10: answering for one week. About $100: answering for one month. About $1,000: answering for one year.",
+   "moral": "Small daily amounts grow by a factor of a few hundred in a year.",
+   "difficultyInputs": {
+    "level": 1,
+    "steps": 2,
+    "size": 4
+   },
+   "difficulty": 4,
+   "seed": "w13-0:0",
+   "capstone": false,
+   "date": "2027-03-08",
+   "serial": 90,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "fe-d-0091",
+   "template": "walk-time",
+   "concept": "everyday",
+   "level": 1,
+   "title": "On foot",
+   "prompt": "About how many minutes does it take to walk 12 km at an ordinary pace, without stopping?",
+   "choices": [
+    "About 10⁻⁶ minutes",
+    "About 0.1 minutes",
+    "About 1 minute",
+    "About 100 minutes"
+   ],
+   "answer": 3,
+   "explanation": "People walk at 1.1 to 1.65 meters a second. 12 km is 12,000 meters. Seconds = meters ÷ speed, and minutes = seconds ÷ 60. That gives 120 to 180 minutes: about 100 minutes. About 10⁻⁶ minutes: dividing the speed by the distance. About 0.1 minutes: forgetting that a kilometer is 1,000 meters. About 1 minute: dividing by 60 twice, which gives hours.",
+   "moral": "Kilometers to meters, seconds to minutes: count the conversions before you trust the answer.",
+   "learnMore": [
+    {
+     "text": "Preferred walking speed, Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Preferred_walking_speed"
+    }
+   ],
+   "difficultyInputs": {
+    "level": 1,
+    "steps": 3,
+    "size": 2
+   },
+   "difficulty": 4,
+   "seed": "w13-1:0",
+   "capstone": false,
+   "date": "2027-03-09",
    "serial": 91,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "fe-d-0092",
+   "template": "commute",
+   "concept": "time",
+   "level": 2,
+   "title": "The commute",
+   "prompt": "Someone commutes 60 minutes each way, 5 days a week, 48 weeks a year, for 40 years. About how many hours is that in all?",
+   "choices": [
+    "About 1,000 hours",
+    "About 10,000 hours",
+    "About 1 million hours",
+    "About 100 million hours"
+   ],
+   "answer": 1,
+   "explanation": "Minutes = 2 trips × 60 × 5 days × 48 weeks × 40 years = 1,152,000, and hours = minutes ÷ 60. That gives 19,000 hours: about 10,000 hours. About 1,000 hours: answering in days. About 1 million hours: leaving the answer in minutes. About 100 million hours: multiplying by 60 instead of dividing.",
+   "moral": "Small daily times add up to thousands of hours over a career.",
+   "difficultyInputs": {
+    "level": 2,
+    "steps": 3,
+    "size": 4
+   },
+   "difficulty": 6.5,
+   "seed": "w13-2:0",
+   "capstone": false,
+   "date": "2027-03-10",
+   "serial": 92,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "fe-d-0093",
+   "template": "tiles",
+   "concept": "science",
+   "level": 2,
+   "title": "Tiling the floor",
+   "prompt": "About how many square tiles, 10 cm on a side, does it take to cover the floor of a 20 m by 30 m gym?",
+   "choices": [
+    "About 100,000 tiles",
+    "About 1 million tiles",
+    "About 10 million tiles",
+    "About 100 million tiles"
+   ],
+   "answer": 0,
+   "explanation": "The floor is 20 × 30 = 600 square meters. A square meter is 100 × 100 = 10,000 square centimeters, and a tile is 10 × 10 = 100. That gives 60,000 tiles: about 100,000 tiles. About 1 million tiles: forgetting to square the tile size. About 10 million tiles: using square millimeters for square centimeters. About 100 million tiles: using square millimeters and forgetting to square the tile.",
+   "moral": "Lengths convert by 100; areas convert by 100 × 100.",
+   "difficultyInputs": {
+    "level": 2,
+    "steps": 3,
+    "size": 5
+   },
+   "difficulty": 6.75,
+   "seed": "w13-3:0",
+   "capstone": false,
+   "date": "2027-03-11",
+   "serial": 93,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "fe-d-0094",
+   "template": "render",
+   "concept": "time",
+   "level": 3,
+   "title": "The render farm",
+   "prompt": "An animated film runs at 24 frames a second. Each frame takes 4 hours to draw on one computer, and 1,000 computers share the work. About how many days does a 10-minute film take?",
+   "choices": [
+    "About 1 day",
+    "About 100 days",
+    "About 1,000 days",
+    "About 10,000 days"
+   ],
+   "answer": 0,
+   "explanation": "The film has 10 × 60 × 24 = 14,400 frames. Computer-hours = frames × 4; hours = that ÷ 1,000 computers; days = hours ÷ 24. That gives 2.4 days: about 1 day. About 100 days: answering in hours. About 1,000 days: forgetting that the computers share the work. About 10,000 days: answering in minutes.",
+   "moral": "Work shared by many machines divides; work done one after another adds up.",
+   "difficultyInputs": {
+    "level": 3,
+    "steps": 4,
+    "size": 0
+   },
+   "difficulty": 8,
+   "seed": "w13-4:0",
+   "capstone": false,
+   "date": "2027-03-12",
+   "serial": 94,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "fe-d-0095",
+   "template": "crowd",
+   "concept": "science",
+   "level": 3,
+   "title": "Standing room only",
+   "prompt": "Suppose everyone in the United States stood together in one crowd, each with 0.25 square meters of room. About how many square kilometers would the crowd cover?",
+   "choices": [
+    "About 10⁻⁴ square kilometers",
+    "About 0.01 square kilometers",
+    "About 10 square kilometers",
+    "About 100 square kilometers"
+   ],
+   "answer": 3,
+   "explanation": "The US has about 342 million people. Square meters = people × 0.25. A square kilometer is 1,000 × 1,000 = 1 million square meters. That gives 85 square kilometers: about 100 square kilometers. About 10⁻⁴ square kilometers: dividing by a million twice. About 0.01 square kilometers: giving the side of the square in kilometers and dividing by 1,000 again. About 10 square kilometers: giving the side of the square (a length) instead of its area.",
+   "moral": "From square meters to square kilometers is a factor of a million, so even huge crowds fit in small squares.",
+   "learnMore": [
+    {
+     "text": "Demographics of the United States, Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Demographics_of_the_United_States"
+    }
+   ],
+   "difficultyInputs": {
+    "level": 3,
+    "steps": 3,
+    "size": 2
+   },
+   "difficulty": 8,
+   "seed": "w13-5:0",
+   "capstone": false,
+   "date": "2027-03-13",
+   "serial": 95,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "fe-d-0096",
+   "template": "cap-walk-moon",
+   "concept": "mixed",
+   "level": "capstone",
+   "title": "A walk to the Moon",
+   "prompt": "If there were a road to the Moon, about how many years would it take to walk it, 4 hours a day at an ordinary pace?",
+   "choices": [
+    "About 0.1 years",
+    "About 1 year",
+    "About 100 years",
+    "About 10,000 years"
+   ],
+   "answer": 2,
+   "explanation": "The Moon is about 384,000 km away. People walk at 1.1 to 1.65 meters a second. That is 3.6 times as many km an hour. Days = km ÷ km an hour ÷ 4 hours, and years = days ÷ 365. That gives 44 to 66 years: about 100 years. On a power-of-ten scale the halfway point between 10 and 100 is about 32, so this rounds up. About 0.1 years: forgetting that a kilometer is 1,000 meters. About 1 year: answering in centuries. About 10,000 years: answering in days.",
+   "moral": "Space is big: even the nearest world is a lifetime's walk away.",
+   "learnMore": [
+    {
+     "text": "Lunar distance, Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Lunar_distance"
+    },
+    {
+     "text": "Preferred walking speed, Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Preferred_walking_speed"
+    }
+   ],
+   "difficultyInputs": {
+    "level": 4,
+    "steps": 5,
+    "size": 2
+   },
+   "difficulty": 11,
+   "seed": "w13-cap:0",
+   "capstone": true,
+   "date": "2027-03-14",
+   "serial": 96,
    "puzzleVersion": 1
   }
  ],
@@ -3019,13 +3169,13 @@ window.FERMIFABLES_BANK = {
    "title": "On foot",
    "prompt": "About how many minutes does it take to walk 1 km at an ordinary pace, without stopping?",
    "choices": [
-    "About 10⁻⁵ minutes",
     "About 0.01 minutes",
     "About 0.1 minutes",
-    "About 10 minutes"
+    "About 10 minutes",
+    "About 100 minutes"
    ],
-   "answer": 3,
-   "explanation": "People walk at 1.1 to 1.65 meters a second. 1 km is 1,000 meters. Seconds = meters ÷ speed, and minutes = seconds ÷ 60. That gives 10 to 15 minutes: about 10 minutes. About 10⁻⁵ minutes: dividing the speed by the distance. About 0.01 minutes: forgetting that a kilometer is 1,000 meters. About 0.1 minutes: dividing by 60 twice, which gives hours.",
+   "answer": 2,
+   "explanation": "People walk at 1.1 to 1.65 meters a second. 1 km is 1,000 meters. Seconds = meters ÷ speed, and minutes = seconds ÷ 60. That gives 10 to 15 minutes: about 10 minutes. About 0.01 minutes: forgetting that a kilometer is 1,000 meters. About 0.1 minutes: dividing by 60 twice, which gives hours. About 100 minutes: treating the speed as kilometers an hour.",
    "moral": "Kilometers to meters, seconds to minutes: count the conversions before you trust the answer.",
    "learnMore": [
     {
@@ -3179,13 +3329,13 @@ window.FERMIFABLES_BANK = {
    "title": "On foot",
    "prompt": "About how many minutes does it take to walk 15 km at an ordinary pace, without stopping?",
    "choices": [
-    "About 0.1 minutes",
     "About 1 minute",
     "About 100 minutes",
-    "About 1,000 minutes"
+    "About 1,000 minutes",
+    "About 10,000 minutes"
    ],
-   "answer": 2,
-   "explanation": "People walk at 1.1 to 1.65 meters a second. 15 km is 15,000 meters. Seconds = meters ÷ speed, and minutes = seconds ÷ 60. That gives 150 to 230 minutes: about 100 minutes. About 0.1 minutes: forgetting that a kilometer is 1,000 meters. About 1 minute: dividing by 60 twice, which gives hours. About 1,000 minutes: treating the speed as kilometers an hour.",
+   "answer": 1,
+   "explanation": "People walk at 1.1 to 1.65 meters a second. 15 km is 15,000 meters. Seconds = meters ÷ speed, and minutes = seconds ÷ 60. That gives 150 to 230 minutes: about 100 minutes. About 1 minute: dividing by 60 twice, which gives hours. About 1,000 minutes: treating the speed as kilometers an hour. About 10,000 minutes: leaving the answer in seconds.",
    "moral": "Kilometers to meters, seconds to minutes: count the conversions before you trust the answer.",
    "learnMore": [
     {
@@ -3307,13 +3457,13 @@ window.FERMIFABLES_BANK = {
    "title": "How old is the tip?",
    "prompt": "Someone's hair is 40 cm long. About how many days ago did the tip grow out of the scalp?",
    "choices": [
+    "About 1 day",
     "About 10 days",
     "About 100 days",
-    "About 1,000 days",
-    "About 10,000 days"
+    "About 1,000 days"
    ],
-   "answer": 2,
-   "explanation": "Hair grows about 1 cm a month (0.8 to 1.2). Months = 40 cm ÷ cm a month, and a month is about 30 days. That gives 1,000 to 1,500 days: about 1,000 days. About 10 days: answering in years. About 100 days: answering in months. About 10,000 days: answering in hours.",
+   "answer": 3,
+   "explanation": "Hair grows about 1 cm a month (0.8 to 1.2). Months = 40 cm ÷ cm a month, and a month is about 30 days. That gives 1,000 to 1,500 days: about 1,000 days. About 1 day: answering in decades. About 10 days: answering in years. About 100 days: answering in months.",
    "moral": "A rate in months answers in months: say which unit you want before you divide.",
    "learnMore": [
     {
@@ -3371,13 +3521,13 @@ window.FERMIFABLES_BANK = {
    "title": "How old is the tip?",
    "prompt": "Someone's hair is 15 cm long. About how many days ago did the tip grow out of the scalp?",
    "choices": [
-    "About 0.1 days",
     "About 1 day",
     "About 10 days",
-    "About 1,000 days"
+    "About 1,000 days",
+    "About 10,000 days"
    ],
-   "answer": 3,
-   "explanation": "Hair grows about 1 cm a month (0.8 to 1.2). Months = 15 cm ÷ cm a month, and a month is about 30 days. That gives 380 to 570 days: about 1,000 days. On a power-of-ten scale the halfway point between 100 and 1,000 is about 320, so this rounds up. About 0.1 days: answering in decades. About 1 day: answering in years. About 10 days: answering in months.",
+   "answer": 2,
+   "explanation": "Hair grows about 1 cm a month (0.8 to 1.2). Months = 15 cm ÷ cm a month, and a month is about 30 days. That gives 380 to 570 days: about 1,000 days. On a power-of-ten scale the halfway point between 100 and 1,000 is about 320, so this rounds up. About 1 day: answering in years. About 10 days: answering in months. About 10,000 days: reading the growth as 1 millimeter a month.",
    "moral": "A rate in months answers in months: say which unit you want before you divide.",
    "learnMore": [
     {
@@ -3627,13 +3777,13 @@ window.FERMIFABLES_BANK = {
    "title": "Breathing in your sleep",
    "prompt": "Someone sleeps 7 hours a night. About how many breaths do they take asleep in ten years?",
    "choices": [
-    "About 1,000 breaths",
     "About 10,000 breaths",
     "About 1 million breaths",
-    "About 10 million breaths"
+    "About 10 million breaths",
+    "About 1 billion breaths"
    ],
-   "answer": 3,
-   "explanation": "An adult at rest breathes 12 to 18 times a minute. A night is 7 × 60 = 420 minutes. Breaths = breaths a minute × minutes a night × 3,652 nights. That gives 18 million to 28 million breaths: about 10 million breaths. About 1,000 breaths: answering for one hour of sleep. About 10,000 breaths: answering for one night. About 1 million breaths: counting hours instead of minutes.",
+   "answer": 2,
+   "explanation": "An adult at rest breathes 12 to 18 times a minute. A night is 7 × 60 = 420 minutes. Breaths = breaths a minute × minutes a night × 3,652 nights. That gives 18 million to 28 million breaths: about 10 million breaths. About 10,000 breaths: answering for one night. About 1 million breaths: counting hours instead of minutes. About 1 billion breaths: treating the rate as breaths a second.",
    "moral": "Write the units next to every number, and they tell you which conversion is missing.",
    "learnMore": [
     {
@@ -3723,13 +3873,13 @@ window.FERMIFABLES_BANK = {
    "title": "Typing it up",
    "prompt": "About how many hours of steady typing does it take to type a 1,000-word letter from a printed copy?",
    "choices": [
+    "About 0.001 hours",
     "About 0.01 hours",
     "About 1 hour",
-    "About 10 hours",
-    "About 1,000 hours"
+    "About 10 hours"
    ],
-   "answer": 1,
-   "explanation": "Most people type 26 to 43 words a minute. Minutes = 1,000 words ÷ words a minute, and hours = minutes ÷ 60. That gives 0.39 to 0.64 hours: about 1 hour. On a power-of-ten scale the halfway point between 0.1 and 1 is about 0.32, so this rounds up. About 0.01 hours: answering in days of round-the-clock typing. About 10 hours: leaving the answer in minutes. About 1,000 hours: leaving the answer in seconds.",
+   "answer": 2,
+   "explanation": "Most people type 26 to 43 words a minute. Minutes = 1,000 words ÷ words a minute, and hours = minutes ÷ 60. That gives 0.39 to 0.64 hours: about 1 hour. On a power-of-ten scale the halfway point between 0.1 and 1 is about 0.32, so this rounds up. About 0.001 hours: answering in weeks of round-the-clock typing. About 0.01 hours: answering in days of round-the-clock typing. About 10 hours: leaving the answer in minutes.",
    "moral": "A rate per minute gives minutes; the last step to hours is the one people skip.",
    "learnMore": [
     {
@@ -3755,13 +3905,13 @@ window.FERMIFABLES_BANK = {
    "title": "Typing it up",
    "prompt": "About how many hours of steady typing does it take to type a 20,000-word manual from a printed copy?",
    "choices": [
+    "About 1 hour",
     "About 10 hours",
     "About 100 hours",
-    "About 1,000 hours",
-    "About 100,000 hours"
+    "About 1,000 hours"
    ],
-   "answer": 0,
-   "explanation": "Most people type 26 to 43 words a minute. Minutes = 20,000 words ÷ words a minute, and hours = minutes ÷ 60. That gives 7.8 to 13 hours: about 10 hours. About 100 hours: counting letters (about 6 to a word) instead of words. About 1,000 hours: leaving the answer in minutes. About 100,000 hours: leaving the answer in seconds.",
+   "answer": 1,
+   "explanation": "Most people type 26 to 43 words a minute. Minutes = 20,000 words ÷ words a minute, and hours = minutes ÷ 60. That gives 7.8 to 13 hours: about 10 hours. About 1 hour: answering in days of round-the-clock typing. About 100 hours: counting letters (about 6 to a word) instead of words. About 1,000 hours: leaving the answer in minutes.",
    "moral": "A rate per minute gives minutes; the last step to hours is the one people skip.",
    "learnMore": [
     {
@@ -3851,13 +4001,13 @@ window.FERMIFABLES_BANK = {
    "title": "A long read",
    "prompt": "A book has 400 pages of about 300 words each. About how many hours does it take to read silently, cover to cover?",
    "choices": [
-    "About 0.01 hours",
     "About 0.1 hours",
     "About 10 hours",
-    "About 1,000 hours"
+    "About 1,000 hours",
+    "About 10,000 hours"
    ],
-   "answer": 2,
-   "explanation": "Adults read silently at roughly 280 to 430 words a minute. The book has 400 × 300 = 120,000 words. Minutes = words ÷ words a minute, and hours = minutes ÷ 60. That gives 4.7 to 7 hours: about 10 hours. About 0.01 hours: forgetting the words on each page. About 0.1 hours: answering in days of nonstop reading. About 1,000 hours: leaving the answer in minutes.",
+   "answer": 1,
+   "explanation": "Adults read silently at roughly 280 to 430 words a minute. The book has 400 × 300 = 120,000 words. Minutes = words ÷ words a minute, and hours = minutes ÷ 60. That gives 4.7 to 7 hours: about 10 hours. About 0.1 hours: answering in days of nonstop reading. About 1,000 hours: leaving the answer in minutes. About 10,000 hours: leaving the answer in seconds.",
    "moral": "Multiply out the whole quantity first, then divide by the rate, then fix the unit.",
    "learnMore": [
     {
@@ -3941,13 +4091,13 @@ window.FERMIFABLES_BANK = {
    "title": "The commute",
    "prompt": "Someone commutes 15 minutes each way, 5 days a week, 48 weeks a year, for 5 years. About how many hours is that in all?",
    "choices": [
+    "About 1 hour",
     "About 10 hours",
     "About 100 hours",
-    "About 1,000 hours",
-    "About 100,000 hours"
+    "About 1,000 hours"
    ],
-   "answer": 2,
-   "explanation": "Minutes = 2 trips × 15 × 5 days × 48 weeks × 5 years = 36,000, and hours = minutes ÷ 60. That gives 600 hours: about 1,000 hours. About 10 hours: answering in days. About 100 hours: answering for one year. About 100,000 hours: leaving the answer in minutes.",
+   "answer": 3,
+   "explanation": "Minutes = 2 trips × 15 × 5 days × 48 weeks × 5 years = 36,000, and hours = minutes ÷ 60. That gives 600 hours: about 1,000 hours. About 1 hour: answering for one week. About 10 hours: answering in days. About 100 hours: answering for one year.",
    "moral": "Small daily times add up to thousands of hours over a career.",
    "difficultyInputs": {
     "level": 2,
@@ -3993,13 +4143,13 @@ window.FERMIFABLES_BANK = {
    "title": "The commute",
    "prompt": "Someone commutes 30 minutes each way, 5 days a week, 48 weeks a year, for 20 years. About how many hours is that in all?",
    "choices": [
+    "About 10 hours",
     "About 100 hours",
     "About 10,000 hours",
-    "About 100,000 hours",
-    "About 10 million hours"
+    "About 100,000 hours"
    ],
-   "answer": 1,
-   "explanation": "Minutes = 2 trips × 30 × 5 days × 48 weeks × 20 years = 288,000, and hours = minutes ÷ 60. That gives 4,800 hours: about 10,000 hours. On a power-of-ten scale the halfway point between 1,000 and 10,000 is about 3,200, so this rounds up. About 100 hours: answering for one year. About 100,000 hours: leaving the answer in minutes. About 10 million hours: multiplying by 60 instead of dividing.",
+   "answer": 2,
+   "explanation": "Minutes = 2 trips × 30 × 5 days × 48 weeks × 20 years = 288,000, and hours = minutes ÷ 60. That gives 4,800 hours: about 10,000 hours. On a power-of-ten scale the halfway point between 1,000 and 10,000 is about 3,200, so this rounds up. About 10 hours: answering for one week. About 100 hours: answering for one year. About 100,000 hours: leaving the answer in minutes.",
    "moral": "Small daily times add up to thousands of hours over a career.",
    "difficultyInputs": {
     "level": 2,
@@ -4019,13 +4169,13 @@ window.FERMIFABLES_BANK = {
    "title": "The render farm",
    "prompt": "An animated film runs at 24 frames a second. Each frame takes 1 hour to draw on one computer, and 100 computers share the work. About how many days does a 1-minute film take?",
    "choices": [
+    "About 0.01 days",
     "About 0.1 days",
     "About 1 day",
-    "About 10 days",
-    "About 100 days"
+    "About 10 days"
    ],
-   "answer": 1,
-   "explanation": "The film has 1 × 60 × 24 = 1,440 frames. Computer-hours = frames × 1; hours = that ÷ 100 computers; days = hours ÷ 24. That gives 0.6 days: about 1 day. About 0.1 days: assuming every frame is drawn at once. About 10 days: answering in hours. About 100 days: forgetting that the computers share the work.",
+   "answer": 2,
+   "explanation": "The film has 1 × 60 × 24 = 1,440 frames. Computer-hours = frames × 1; hours = that ÷ 100 computers; days = hours ÷ 24. That gives 0.6 days: about 1 day. About 0.01 days: forgetting the 24 frames each second. About 0.1 days: assuming every frame is drawn at once. About 10 days: answering in hours.",
    "moral": "Work shared by many machines divides; work done one after another adds up.",
    "difficultyInputs": {
     "level": 3,
@@ -4071,13 +4221,13 @@ window.FERMIFABLES_BANK = {
    "title": "The render farm",
    "prompt": "An animated film runs at 24 frames a second. Each frame takes 2 hours to draw on one computer, and 1,000 computers share the work. About how many days does a 1-minute film take?",
    "choices": [
+    "About 0.01 days",
     "About 0.1 days",
     "About 1 day",
-    "About 100 days",
-    "About 100,000 days"
+    "About 100 days"
    ],
-   "answer": 0,
-   "explanation": "The film has 1 × 60 × 24 = 1,440 frames. Computer-hours = frames × 2; hours = that ÷ 1,000 computers; days = hours ÷ 24. That gives 0.12 days: about 0.1 days. About 1 day: answering in hours. About 100 days: forgetting that the computers share the work. About 100,000 days: multiplying by the computers instead of dividing.",
+   "answer": 1,
+   "explanation": "The film has 1 × 60 × 24 = 1,440 frames. Computer-hours = frames × 2; hours = that ÷ 1,000 computers; days = hours ÷ 24. That gives 0.12 days: about 0.1 days. About 0.01 days: forgetting the 24 frames each second. About 1 day: answering in hours. About 100 days: answering in minutes.",
    "moral": "Work shared by many machines divides; work done one after another adds up.",
    "difficultyInputs": {
     "level": 3,
@@ -4097,13 +4247,13 @@ window.FERMIFABLES_BANK = {
    "title": "The render farm",
    "prompt": "An animated film runs at 24 frames a second. Each frame takes 1 hour to draw on one computer, and 10 computers share the work. About how many days does a 10-minute film take?",
    "choices": [
-    "About 0.1 days",
     "About 1 day",
     "About 100 days",
-    "About 1,000 days"
+    "About 1,000 days",
+    "About 10,000 days"
    ],
-   "answer": 2,
-   "explanation": "The film has 10 × 60 × 24 = 14,400 frames. Computer-hours = frames × 1; hours = that ÷ 10 computers; days = hours ÷ 24. That gives 60 days: about 100 days. About 0.1 days: counting minutes of film as frames. About 1 day: forgetting the 24 frames each second. About 1,000 days: answering in hours.",
+   "answer": 1,
+   "explanation": "The film has 10 × 60 × 24 = 14,400 frames. Computer-hours = frames × 1; hours = that ÷ 10 computers; days = hours ÷ 24. That gives 60 days: about 100 days. About 1 day: forgetting the 24 frames each second. About 1,000 days: answering in hours. About 10,000 days: multiplying by the computers instead of dividing.",
    "moral": "Work shared by many machines divides; work done one after another adds up.",
    "difficultyInputs": {
     "level": 3,
@@ -4267,13 +4417,13 @@ window.FERMIFABLES_BANK = {
    "title": "Binge watching",
    "prompt": "Someone streams HD video 5 hours a day. About how many gigabytes (GB) of data is that in a week?",
    "choices": [
-    "About 0.1 gigabytes",
-    "About 1 gigabyte",
-    "About 10 gigabytes",
-    "About 100 gigabytes"
+    "About 100 gigabytes",
+    "About 1,000 gigabytes",
+    "About 10,000 gigabytes",
+    "About 100,000 gigabytes"
    ],
-   "answer": 3,
-   "explanation": "HD streaming uses up to 3 GB an hour (2.4 to 3). GB = GB an hour × 5 hours a day × 7 days. That gives 84 to 110 gigabytes: about 100 gigabytes. About 0.1 gigabytes: answering in terabytes (÷ 1,000). About 1 gigabyte: answering for one hour. About 10 gigabytes: answering for one day.",
+   "answer": 0,
+   "explanation": "HD streaming uses up to 3 GB an hour (2.4 to 3). GB = GB an hour × 5 hours a day × 7 days. That gives 84 to 110 gigabytes: about 100 gigabytes. About 1,000 gigabytes: turning bytes into bits (× 8). About 10,000 gigabytes: treating the rate as GB a minute. About 100,000 gigabytes: answering in megabytes.",
    "moral": "Data plans are in bytes, connection speeds in bits: a factor of 8 hides in between.",
    "learnMore": [
     {
@@ -4299,13 +4449,13 @@ window.FERMIFABLES_BANK = {
    "title": "Binge watching",
    "prompt": "Someone streams HD video 3 hours a day. About how many gigabytes (GB) of data is that in a week?",
    "choices": [
+    "About 0.1 gigabytes",
     "About 1 gigabyte",
     "About 10 gigabytes",
-    "About 100 gigabytes",
-    "About 1,000 gigabytes"
+    "About 100 gigabytes"
    ],
-   "answer": 2,
-   "explanation": "HD streaming uses up to 3 GB an hour (2.4 to 3). GB = GB an hour × 3 hours a day × 7 days. That gives 50 to 63 gigabytes: about 100 gigabytes. About 1 gigabyte: answering for one hour. About 10 gigabytes: answering for one day. About 1,000 gigabytes: turning bytes into bits (× 8).",
+   "answer": 3,
+   "explanation": "HD streaming uses up to 3 GB an hour (2.4 to 3). GB = GB an hour × 3 hours a day × 7 days. That gives 50 to 63 gigabytes: about 100 gigabytes. About 0.1 gigabytes: answering in terabytes (÷ 1,000). About 1 gigabyte: answering for one hour. About 10 gigabytes: answering for one day.",
    "moral": "Data plans are in bytes, connection speeds in bits: a factor of 8 hides in between.",
    "learnMore": [
     {
@@ -4331,13 +4481,13 @@ window.FERMIFABLES_BANK = {
    "title": "Binge watching",
    "prompt": "Someone streams HD video 3 hours a day. About how many gigabytes (GB) of data is that in a 30-day month?",
    "choices": [
-    "About 0.1 gigabytes",
     "About 1 gigabyte",
     "About 10 gigabytes",
-    "About 100 gigabytes"
+    "About 100 gigabytes",
+    "About 1,000 gigabytes"
    ],
-   "answer": 3,
-   "explanation": "HD streaming uses up to 3 GB an hour (2.4 to 3). GB = GB an hour × 3 hours a day × 30 days. That gives 220 to 270 gigabytes: about 100 gigabytes. About 0.1 gigabytes: answering in terabytes (÷ 1,000). About 1 gigabyte: answering for one hour. About 10 gigabytes: answering for one day.",
+   "answer": 2,
+   "explanation": "HD streaming uses up to 3 GB an hour (2.4 to 3). GB = GB an hour × 3 hours a day × 30 days. That gives 220 to 270 gigabytes: about 100 gigabytes. About 1 gigabyte: answering for one hour. About 10 gigabytes: answering for one day. About 1,000 gigabytes: turning bytes into bits (× 8).",
    "moral": "Data plans are in bytes, connection speeds in bits: a factor of 8 hides in between.",
    "learnMore": [
     {
@@ -4363,13 +4513,13 @@ window.FERMIFABLES_BANK = {
    "title": "Binge watching",
    "prompt": "Someone streams HD video 3 hours a day. About how many gigabytes (GB) of data is that in two weeks?",
    "choices": [
+    "About 0.1 gigabytes",
+    "About 1 gigabyte",
     "About 10 gigabytes",
-    "About 100 gigabytes",
-    "About 1,000 gigabytes",
-    "About 10,000 gigabytes"
+    "About 100 gigabytes"
    ],
-   "answer": 1,
-   "explanation": "HD streaming uses up to 3 GB an hour (2.4 to 3). GB = GB an hour × 3 hours a day × 14 days. That gives 100 to 130 gigabytes: about 100 gigabytes. About 10 gigabytes: answering for one day. About 1,000 gigabytes: turning bytes into bits (× 8). About 10,000 gigabytes: treating the rate as GB a minute.",
+   "answer": 3,
+   "explanation": "HD streaming uses up to 3 GB an hour (2.4 to 3). GB = GB an hour × 3 hours a day × 14 days. That gives 100 to 130 gigabytes: about 100 gigabytes. About 0.1 gigabytes: answering in terabytes (÷ 1,000). About 1 gigabyte: answering for one hour. About 10 gigabytes: answering for one day.",
    "moral": "Data plans are in bytes, connection speeds in bits: a factor of 8 hides in between.",
    "learnMore": [
     {
@@ -4707,13 +4857,13 @@ window.FERMIFABLES_BANK = {
    "title": "The coffee habit",
    "prompt": "A coffee costs $6, bought three times a week. About how much is that over a year?",
    "choices": [
+    "About $10",
     "About $100",
     "About $1,000",
-    "About $10,000",
-    "About $100,000"
+    "About $10,000"
    ],
-   "answer": 1,
-   "explanation": "That is 3 coffees a week, and a year has 52 weeks. Cost = $6 × 3 × 52. That gives $940: about $1,000. About $100: answering for one month. About $10,000: multiplying by 365 days as well as by the coffees a week. About $100,000: counting the price in cents.",
+   "answer": 2,
+   "explanation": "That is 3 coffees a week, and a year has 52 weeks. Cost = $6 × 3 × 52. That gives $940: about $1,000. About $10: answering for one week. About $100: answering for one month. About $10,000: multiplying by 12 months as well as by 52 weeks.",
    "moral": "Small daily amounts grow by a factor of a few hundred in a year.",
    "difficultyInputs": {
     "level": 1,
@@ -4733,13 +4883,13 @@ window.FERMIFABLES_BANK = {
    "title": "The coffee habit",
    "prompt": "A coffee costs $2.50, bought every day. About how much is that over 5 years?",
    "choices": [
-    "About $100",
     "About $1,000",
     "About $10,000",
-    "About $100,000"
+    "About $100,000",
+    "About $1 million"
    ],
-   "answer": 2,
-   "explanation": "That is 7 coffees a week, and a year has 52 weeks. Cost = $2.50 × 7 × 52 × 5. That gives $4,600: about $10,000. On a power-of-ten scale the halfway point between $1,000 and $10,000 is about $3,200, so this rounds up. About $100: answering for one month. About $1,000: answering for one year. About $100,000: multiplying by 12 months as well as by 52 weeks.",
+   "answer": 1,
+   "explanation": "That is 7 coffees a week, and a year has 52 weeks. Cost = $2.50 × 7 × 52 × 5. That gives $4,600: about $10,000. On a power-of-ten scale the halfway point between $1,000 and $10,000 is about $3,200, so this rounds up. About $1,000: answering for one year. About $100,000: multiplying by 12 months as well as by 52 weeks. About $1 million: counting the price in cents.",
    "moral": "Small daily amounts grow by a factor of a few hundred in a year.",
    "difficultyInputs": {
     "level": 1,
@@ -4785,13 +4935,13 @@ window.FERMIFABLES_BANK = {
    "title": "The coffee habit",
    "prompt": "A coffee costs $7, bought every day. About how much is that over 10 years?",
    "choices": [
-    "About $100",
     "About $1,000",
     "About $10,000",
-    "About $100,000"
+    "About $100,000",
+    "About $1 million"
    ],
-   "answer": 2,
-   "explanation": "That is 7 coffees a week, and a year has 52 weeks. Cost = $7 × 7 × 52 × 10. That gives $25,000: about $10,000. About $100: answering for one week. About $1,000: answering for one year. About $100,000: multiplying by 12 months as well as by 52 weeks.",
+   "answer": 1,
+   "explanation": "That is 7 coffees a week, and a year has 52 weeks. Cost = $7 × 7 × 52 × 10. That gives $25,000: about $10,000. About $1,000: answering for one year. About $100,000: multiplying by 365 days as well as by the coffees a week. About $1 million: counting the price in cents.",
    "moral": "Small daily amounts grow by a factor of a few hundred in a year.",
    "difficultyInputs": {
     "level": 1,
@@ -4837,13 +4987,13 @@ window.FERMIFABLES_BANK = {
    "title": "The power bill",
    "prompt": "Electricity costs 22 cents a kilowatt-hour (kWh). About how much does a typical US home pay for electricity in a month?",
    "choices": [
+    "About $10",
     "About $100",
     "About $1,000",
-    "About $10,000",
-    "About $100,000"
+    "About $10,000"
    ],
-   "answer": 0,
-   "explanation": "A US home uses about 10,800 kWh a year (8,600 to 12,900). Dollars = kWh × $0.22 ÷ 12 months. That gives $160 to $240: about $100. About $1,000: answering for a year instead of a month. About $10,000: treating the cents as dollars. About $100,000: counting watt-hours instead of kilowatt-hours.",
+   "answer": 1,
+   "explanation": "A US home uses about 10,800 kWh a year (8,600 to 12,900). Dollars = kWh × $0.22 ÷ 12 months. That gives $160 to $240: about $100. About $10: answering for one day. About $1,000: answering for a year instead of a month. About $10,000: treating the cents as dollars.",
    "moral": "Prices in cents and totals in dollars: a factor of 100 waits at the end.",
    "learnMore": [
     {
@@ -4869,13 +5019,13 @@ window.FERMIFABLES_BANK = {
    "title": "The power bill",
    "prompt": "Electricity costs 12 cents a kilowatt-hour (kWh). About how much does a typical US home pay for electricity in a month?",
    "choices": [
-    "About $10",
     "About $100",
     "About $1,000",
-    "About $10,000"
+    "About $10,000",
+    "About $100,000"
    ],
-   "answer": 1,
-   "explanation": "A US home uses about 10,800 kWh a year (8,600 to 12,900). Dollars = kWh × $0.12 ÷ 12 months. That gives $86 to $130: about $100. About $10: answering for one day. About $1,000: answering for a year instead of a month. About $10,000: treating the cents as dollars.",
+   "answer": 0,
+   "explanation": "A US home uses about 10,800 kWh a year (8,600 to 12,900). Dollars = kWh × $0.12 ÷ 12 months. That gives $86 to $130: about $100. About $1,000: answering for a year instead of a month. About $10,000: treating the cents as dollars. About $100,000: counting watt-hours instead of kilowatt-hours.",
    "moral": "Prices in cents and totals in dollars: a factor of 100 waits at the end.",
    "learnMore": [
     {
@@ -4933,13 +5083,13 @@ window.FERMIFABLES_BANK = {
    "title": "The power bill",
    "prompt": "Electricity costs 18 cents a kilowatt-hour (kWh). About how much does a typical US home pay for electricity in a month?",
    "choices": [
-    "About $0.1",
     "About $10",
     "About $100",
-    "About $1,000"
+    "About $1,000",
+    "About $10,000"
    ],
-   "answer": 2,
-   "explanation": "A US home uses about 10,800 kWh a year (8,600 to 12,900). Dollars = kWh × $0.18 ÷ 12 months. That gives $130 to $190: about $100. About $0.1: answering for one hour. About $10: answering for one day. About $1,000: answering for a year instead of a month.",
+   "answer": 1,
+   "explanation": "A US home uses about 10,800 kWh a year (8,600 to 12,900). Dollars = kWh × $0.18 ÷ 12 months. That gives $130 to $190: about $100. About $10: answering for one day. About $1,000: answering for a year instead of a month. About $10,000: treating the cents as dollars.",
    "moral": "Prices in cents and totals in dollars: a factor of 100 waits at the end.",
    "learnMore": [
     {
@@ -5043,13 +5193,13 @@ window.FERMIFABLES_BANK = {
    "title": "Filling up a city",
    "prompt": "Gas costs $3.75 a gallon. About how much does it cost to fuel one car for a year?",
    "choices": [
+    "About $10",
     "About $100",
     "About $1,000",
-    "About $100,000",
-    "About $1 million"
+    "About $100,000"
    ],
-   "answer": 1,
-   "explanation": "A US car is driven about 13,500 miles a year (10,800 to 16,200). A car goes about 27 miles on a gallon (22 to 33). Gallons = miles ÷ miles a gallon; dollars = gallons × $3.75. That gives $1,200 to $2,800: about $1,000. About $100: answering for one month. About $100,000: counting the price in cents. About $1 million: multiplying by the miles a gallon instead of dividing.",
+   "answer": 2,
+   "explanation": "A US car is driven about 13,500 miles a year (10,800 to 16,200). A car goes about 27 miles on a gallon (22 to 33). Gallons = miles ÷ miles a gallon; dollars = gallons × $3.75. That gives $1,200 to $2,800: about $1,000. About $10: answering for one day. About $100: answering for one month. About $100,000: counting the price in cents.",
    "moral": "Miles ÷ miles per gallon gives gallons: check that the units cancel the way you mean.",
    "learnMore": [
     {
@@ -5315,13 +5465,13 @@ window.FERMIFABLES_BANK = {
    "title": "Counting to the thunder",
    "prompt": "Lightning strikes 0.7 km away. About how many seconds after the flash does the thunder arrive?",
    "choices": [
+    "About 0.001 seconds",
     "About 0.1 seconds",
     "About 1 second",
-    "About 1,000 seconds",
-    "About 100,000 seconds"
+    "About 1,000 seconds"
    ],
-   "answer": 1,
-   "explanation": "Sound goes about 343 meters a second. The light arrives almost at once. 0.7 km is 700 meters, and seconds = meters ÷ speed. That gives 2 seconds: about 1 second. About 0.1 seconds: giving the answer in minutes. About 1,000 seconds: giving the answer in milliseconds. About 100,000 seconds: multiplying by the speed instead of dividing.",
+   "answer": 2,
+   "explanation": "Sound goes about 343 meters a second. The light arrives almost at once. 0.7 km is 700 meters, and seconds = meters ÷ speed. That gives 2 seconds: about 1 second. About 0.001 seconds: forgetting that a kilometer is 1,000 meters. About 0.1 seconds: giving the answer in minutes. About 1,000 seconds: giving the answer in milliseconds.",
    "moral": "Distance ÷ speed is a time; distance × speed is nothing at all.",
    "learnMore": [
     {
@@ -5347,13 +5497,13 @@ window.FERMIFABLES_BANK = {
    "title": "Counting to the thunder",
    "prompt": "Lightning strikes 2 km away. About how many seconds after the flash does the thunder arrive?",
    "choices": [
-    "About 0.01 seconds",
     "About 0.1 seconds",
     "About 10 seconds",
-    "About 10,000 seconds"
+    "About 10,000 seconds",
+    "About 1 million seconds"
    ],
-   "answer": 2,
-   "explanation": "Sound goes about 343 meters a second. The light arrives almost at once. 2 km is 2,000 meters, and seconds = meters ÷ speed. That gives 5.8 seconds: about 10 seconds. About 0.01 seconds: forgetting that a kilometer is 1,000 meters. About 0.1 seconds: giving the answer in minutes. About 10,000 seconds: giving the answer in milliseconds.",
+   "answer": 1,
+   "explanation": "Sound goes about 343 meters a second. The light arrives almost at once. 2 km is 2,000 meters, and seconds = meters ÷ speed. That gives 5.8 seconds: about 10 seconds. About 0.1 seconds: giving the answer in minutes. About 10,000 seconds: giving the answer in milliseconds. About 1 million seconds: multiplying by the speed instead of dividing.",
    "moral": "Distance ÷ speed is a time; distance × speed is nothing at all.",
    "learnMore": [
     {
@@ -5411,13 +5561,13 @@ window.FERMIFABLES_BANK = {
    "title": "Counting to the thunder",
    "prompt": "Lightning strikes 4 km away. About how many seconds after the flash does the thunder arrive?",
    "choices": [
+    "About 0.01 seconds",
     "About 0.1 seconds",
     "About 10 seconds",
-    "About 10,000 seconds",
-    "About 1 million seconds"
+    "About 10,000 seconds"
    ],
-   "answer": 1,
-   "explanation": "Sound goes about 343 meters a second. The light arrives almost at once. 4 km is 4,000 meters, and seconds = meters ÷ speed. That gives 12 seconds: about 10 seconds. About 0.1 seconds: dividing the speed by the distance. About 10,000 seconds: giving the answer in milliseconds. About 1 million seconds: multiplying by the speed instead of dividing.",
+   "answer": 2,
+   "explanation": "Sound goes about 343 meters a second. The light arrives almost at once. 4 km is 4,000 meters, and seconds = meters ÷ speed. That gives 12 seconds: about 10 seconds. About 0.01 seconds: forgetting that a kilometer is 1,000 meters. About 0.1 seconds: dividing the speed by the distance. About 10,000 seconds: giving the answer in milliseconds.",
    "moral": "Distance ÷ speed is a time; distance × speed is nothing at all.",
    "learnMore": [
     {
@@ -5443,13 +5593,13 @@ window.FERMIFABLES_BANK = {
    "title": "At the speed of light",
    "prompt": "About how many seconds does light take to go around the Earth at the equator 10 times?",
    "choices": [
+    "About 0.001 seconds",
     "About 0.01 seconds",
     "About 1 second",
-    "About 1,000 seconds",
-    "About 1 million seconds"
+    "About 1,000 seconds"
    ],
-   "answer": 1,
-   "explanation": "The equator is about 40,000 km around. Light goes about 300,000 km a second. Seconds = 10 × distance ÷ speed. That gives 1.3 seconds: about 1 second. About 0.01 seconds: giving the answer in minutes. About 1,000 seconds: giving the answer in milliseconds. About 1 million seconds: using the speed of sound.",
+   "answer": 2,
+   "explanation": "The equator is about 40,000 km around. Light goes about 300,000 km a second. Seconds = 10 × distance ÷ speed. That gives 1.3 seconds: about 1 second. About 0.001 seconds: giving the answer in hours. About 0.01 seconds: giving the answer in minutes. About 1,000 seconds: giving the answer in milliseconds.",
    "moral": "Light is fast but not instant: a second to the Moon, minutes to the Sun.",
    "learnMore": [
     {
@@ -5515,13 +5665,13 @@ window.FERMIFABLES_BANK = {
    "title": "At the speed of light",
    "prompt": "About how many seconds does light take to go once around the Earth at the equator?",
    "choices": [
-    "About 10⁻⁴ seconds",
     "About 0.001 seconds",
     "About 0.1 seconds",
-    "About 100 seconds"
+    "About 100 seconds",
+    "About 100,000 seconds"
    ],
-   "answer": 2,
-   "explanation": "The equator is about 40,000 km around. Light goes about 300,000 km a second. Seconds = distance ÷ speed. That gives 0.13 seconds: about 0.1 seconds. About 10⁻⁴ seconds: giving the answer in hours. About 0.001 seconds: giving the answer in minutes. About 100 seconds: giving the answer in milliseconds.",
+   "answer": 1,
+   "explanation": "The equator is about 40,000 km around. Light goes about 300,000 km a second. Seconds = distance ÷ speed. That gives 0.13 seconds: about 0.1 seconds. About 0.001 seconds: giving the answer in minutes. About 100 seconds: giving the answer in milliseconds. About 100,000 seconds: using the speed of sound.",
    "moral": "Light is fast but not instant: a second to the Moon, minutes to the Sun.",
    "learnMore": [
     {
@@ -5949,7 +6099,7 @@ window.FERMIFABLES_BANK = {
    "concept": "mixed",
    "level": 3,
    "title": "A walk to the Moon",
-   "prompt": "If there were a road to the Moon, about how many years would it take to walk it, 4 hours a day at an ordinary pace?",
+   "prompt": "If there were a road to the Moon and back, about how many years would it take to walk it, 8 hours a day at an ordinary pace?",
    "choices": [
     "About 100 years",
     "About 10,000 years",
@@ -5957,7 +6107,7 @@ window.FERMIFABLES_BANK = {
     "About 10 million years"
    ],
    "answer": 0,
-   "explanation": "The Moon is about 384,000 km away. People walk at 1.1 to 1.65 meters a second. That is 3.6 times as many km an hour. Days = km ÷ km an hour ÷ 4 hours, and years = days ÷ 365. That gives 44 to 66 years: about 100 years. On a power-of-ten scale the halfway point between 10 and 100 is about 32, so this rounds up. About 10,000 years: answering in days. About 100,000 years: answering in hours of walking. About 10 million years: answering in minutes of walking.",
+   "explanation": "The Moon is about 384,000 km away. People walk at 1.1 to 1.65 meters a second. That is 3.6 times as many km an hour. Days = 2 × km ÷ km an hour ÷ 8 hours, and years = days ÷ 365. That gives 44 to 66 years: about 100 years. On a power-of-ten scale the halfway point between 10 and 100 is about 32, so this rounds up. About 10,000 years: answering in days. About 100,000 years: answering in hours of walking. About 10 million years: answering in minutes of walking.",
    "moral": "Space is big: even the nearest world is a lifetime's walk away.",
    "learnMore": [
     {
@@ -5975,7 +6125,7 @@ window.FERMIFABLES_BANK = {
     "size": 2
    },
    "difficulty": 11,
-   "seed": "u-cap-walk-moon-0:0",
+   "seed": "u-cap-walk-moon-0:10",
    "serial": 97,
    "puzzleVersion": 1
   },
