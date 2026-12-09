@@ -3158,6 +3158,74 @@ window.FERMIFABLES_BANK = {
    "date": "2027-03-14",
    "serial": 96,
    "puzzleVersion": 1
+  },
+  {
+   "id": "fe-d-0097",
+   "template": "typing",
+   "concept": "time",
+   "level": 1,
+   "title": "Typing it up",
+   "prompt": "About how many hours of steady typing does it take to type a 400,000-word encyclopedia volume from a printed copy?",
+   "choices": [
+    "About 1 hour",
+    "About 10 hours",
+    "About 100 hours",
+    "About 1,000 hours"
+   ],
+   "answer": 2,
+   "explanation": "Most people type 26 to 43 words a minute. Minutes = 400,000 words ÷ words a minute, and hours = minutes ÷ 60. That gives 160 to 260 hours: about 100 hours. About 1 hour: answering in weeks of round-the-clock typing. About 10 hours: treating the speed as words a second. About 1,000 hours: counting letters (about 6 to a word) instead of words.",
+   "moral": "A rate per minute gives minutes; the last step to hours is the one people skip.",
+   "learnMore": [
+    {
+     "text": "Words per minute, Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Words_per_minute"
+    }
+   ],
+   "difficultyInputs": {
+    "level": 1,
+    "steps": 2,
+    "size": 2
+   },
+   "difficulty": 3.5,
+   "seed": "w0-1:0",
+   "capstone": false,
+   "date": "2027-03-22",
+   "serial": 97,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "fe-d-0098",
+   "template": "heartbeats",
+   "concept": "everyday",
+   "level": 1,
+   "title": "Heartbeats",
+   "prompt": "About how many times does a resting heart beat in a 4-hour drive?",
+   "choices": [
+    "About 100 heartbeats",
+    "About 10,000 heartbeats",
+    "About 1 million heartbeats",
+    "About 100 million heartbeats"
+   ],
+   "answer": 1,
+   "explanation": "A resting heart beats 60 to 100 times a minute. Four hours is 4 × 60 = 240 minutes. Beats = beats a minute × minutes. That gives 14,000 to 24,000 heartbeats: about 10,000 heartbeats. About 100 heartbeats: counting hours instead of minutes. About 1 million heartbeats: treating the rate as beats a second. About 100 million heartbeats: answering for a whole year.",
+   "moral": "Turn every rate and every stretch of time into the same unit before you multiply.",
+   "learnMore": [
+    {
+     "text": "Heart rate, Wikipedia (citing the American Heart Association)",
+     "url": "https://en.wikipedia.org/wiki/Heart_rate"
+    }
+   ],
+   "difficultyInputs": {
+    "level": 1,
+    "steps": 2,
+    "size": 4
+   },
+   "difficulty": 4,
+   "seed": "w0-0:0",
+   "capstone": false,
+   "date": "2027-03-23",
+   "serial": 98,
+   "puzzleVersion": 1
   }
  ],
  "unlimited": [
