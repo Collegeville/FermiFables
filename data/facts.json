@@ -1,0 +1,185 @@
+{
+  "about": "The facts FermiFables puzzles are built from. Each has a low and a high value: the checker works every answer out at both ends and uses a puzzle only if the whole range falls in one power of ten. Where a source gives one typical figure, the range is that figure ± 20% (noted under 'basis'), because a Fermi estimate needs the size, not the decimals. Every value was read from the source page itself on the date given in 'checked'. Exact definitions (60 seconds in a minute, 8 bits in a byte, 1,000 grams in a liter of water) are not listed.",
+  "facts": [
+    {
+      "id": "heart_rate",
+      "name": "Resting heart rate of an adult",
+      "low": 60, "high": 100, "unit": "beats per minute",
+      "text": "A resting heart beats 60 to 100 times a minute",
+      "basis": "The usual resting range.",
+      "source": { "title": "Heart rate, Wikipedia (citing the American Heart Association)", "url": "https://en.wikipedia.org/wiki/Heart_rate" },
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "breathing_rate",
+      "name": "Breathing rate of an adult at rest",
+      "low": 12, "high": 18, "unit": "breaths per minute",
+      "text": "An adult at rest breathes 12 to 18 times a minute",
+      "basis": "The page gives 12 to 15 in its text and 15 to 18 in its table; the range covers both.",
+      "source": { "title": "Respiratory rate, Wikipedia", "url": "https://en.wikipedia.org/wiki/Respiratory_rate" },
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "walking_speed",
+      "name": "Preferred walking speed",
+      "low": 1.1, "high": 1.65, "unit": "meters per second",
+      "text": "People walk at 1.1 to 1.65 meters a second",
+      "basis": "The range of typical preferred speeds.",
+      "source": { "title": "Preferred walking speed, Wikipedia", "url": "https://en.wikipedia.org/wiki/Preferred_walking_speed" },
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "typing_speed",
+      "name": "Typing speed",
+      "low": 26, "high": 43, "unit": "words per minute",
+      "text": "Most people type 26 to 43 words a minute",
+      "basis": "Studies give averages of 32.5 (computer transcription, 1999) and 36.2 (phone, 2019); the range is those ± 20%.",
+      "source": { "title": "Words per minute, Wikipedia", "url": "https://en.wikipedia.org/wiki/Words_per_minute" },
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "reading_speed",
+      "name": "Silent reading speed",
+      "low": 284, "high": 426, "unit": "words per minute",
+      "text": "Adults read silently at roughly 280 to 430 words a minute",
+      "basis": "355 words a minute ± 20%.",
+      "source": { "title": "Words per minute, Wikipedia", "url": "https://en.wikipedia.org/wiki/Words_per_minute" },
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "hair_growth",
+      "name": "Scalp hair growth",
+      "low": 0.8, "high": 1.2, "unit": "centimeters per month",
+      "text": "Hair grows about 1 cm a month (0.8 to 1.2)",
+      "basis": "About 1 cm a month ± 20%; the page's full range for scalp hair is wider (0.6 to 3.36 cm).",
+      "source": { "title": "Hair, Wikipedia", "url": "https://en.wikipedia.org/wiki/Hair" },
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "shower_flow",
+      "name": "Showerhead flow",
+      "low": 7.6, "high": 9.5, "unit": "liters per minute",
+      "text": "A showerhead runs 2.0 to 2.5 gallons (7.6 to 9.5 liters) a minute",
+      "basis": "2.5 gallons a minute for a standard head, 2.0 for a WaterSense head; 1 gallon = 3.785 liters.",
+      "source": { "title": "Showerheads, EPA WaterSense", "url": "https://www.epa.gov/watersense/showerheads" },
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "home_electricity",
+      "name": "Electricity a US home uses in a year",
+      "low": 8633, "high": 12949, "unit": "kilowatt-hours per year",
+      "text": "A US home uses about 10,800 kWh a year (8,600 to 12,900)",
+      "basis": "10,791 kWh in 2022 ± 20%.",
+      "source": { "title": "How much electricity does an American home use? EIA FAQ", "url": "https://www.eia.gov/tools/faqs/faq.php?id=97&t=3" },
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "miles_driven",
+      "name": "Miles a US driver drives in a year",
+      "low": 10781, "high": 16171, "unit": "miles per year",
+      "text": "A US car is driven about 13,500 miles a year (10,800 to 16,200)",
+      "basis": "13,476 miles a year ± 20%.",
+      "source": { "title": "Average annual miles per driver, Federal Highway Administration", "url": "https://www.fhwa.dot.gov/ohim/onh00/bar8.htm" },
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "fuel_economy",
+      "name": "Fuel economy of a new US car",
+      "low": 21.8, "high": 32.6, "unit": "miles per gallon",
+      "text": "A car goes about 27 miles on a gallon (22 to 33)",
+      "basis": "27.2 mpg for model year 2024 ± 20%.",
+      "source": { "title": "Highlights of the Automotive Trends Report, EPA", "url": "https://www.epa.gov/automotive-trends/highlights-automotive-trends-report" },
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "stream_hd",
+      "name": "Data used streaming HD video",
+      "low": 2.4, "high": 3, "unit": "gigabytes per hour",
+      "text": "HD streaming uses up to 3 GB an hour (2.4 to 3)",
+      "basis": "Netflix: up to 3 GB an hour for HD; the low end is 20% less.",
+      "source": { "title": "How can I control how much data Netflix uses? Netflix Help Center", "url": "https://help.netflix.com/en/node/87" },
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "us_population",
+      "name": "US population",
+      "low": 341784857, "high": 341784857, "unit": "people",
+      "text": "The US has about 342 million people",
+      "basis": "341,784,857 on July 1, 2025.",
+      "source": { "title": "Demographics of the United States, Wikipedia", "url": "https://en.wikipedia.org/wiki/Demographics_of_the_United_States" },
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "world_population",
+      "name": "World population",
+      "low": 8.3e9, "high": 8.3e9, "unit": "people",
+      "text": "The world has about 8.3 billion people",
+      "basis": "About 8.3 billion in 2026.",
+      "source": { "title": "World population, Wikipedia", "url": "https://en.wikipedia.org/wiki/World_population" },
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "moon_distance",
+      "name": "Distance from the Earth to the Moon",
+      "low": 384399, "high": 384399, "unit": "kilometers",
+      "text": "The Moon is about 384,000 km away",
+      "basis": "The mean lunar distance, 384,399 km.",
+      "source": { "title": "Lunar distance, Wikipedia", "url": "https://en.wikipedia.org/wiki/Lunar_distance" },
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "sun_distance",
+      "name": "Distance from the Earth to the Sun",
+      "low": 149597870.7, "high": 149597870.7, "unit": "kilometers",
+      "text": "The Sun is about 150 million km away",
+      "basis": "One astronomical unit, 149,597,870.7 km exactly.",
+      "source": { "title": "Astronomical unit, Wikipedia", "url": "https://en.wikipedia.org/wiki/Astronomical_unit" },
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "earth_circumference",
+      "name": "Distance around the Earth at the equator",
+      "low": 40075, "high": 40075, "unit": "kilometers",
+      "text": "The equator is about 40,000 km around",
+      "basis": "40,075.017 km.",
+      "source": { "title": "Earth's circumference, Wikipedia", "url": "https://en.wikipedia.org/wiki/Earth%27s_circumference" },
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "speed_of_light",
+      "name": "Speed of light",
+      "low": 299792.458, "high": 299792.458, "unit": "kilometers per second",
+      "text": "Light goes about 300,000 km a second",
+      "basis": "299,792,458 m/s exactly, by definition.",
+      "source": { "title": "Speed of light, Wikipedia", "url": "https://en.wikipedia.org/wiki/Speed_of_light" },
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "speed_of_sound",
+      "name": "Speed of sound in air",
+      "low": 343, "high": 343, "unit": "meters per second",
+      "text": "Sound goes about 343 meters a second",
+      "basis": "Dry air at 20 °C.",
+      "source": { "title": "Speed of sound, Wikipedia", "url": "https://en.wikipedia.org/wiki/Speed_of_sound" },
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "avogadro",
+      "name": "Molecules in a mole",
+      "low": 6.02214076e23, "high": 6.02214076e23, "unit": "per mole",
+      "text": "A mole holds about 6 × 10²³ molecules",
+      "basis": "6.02214076 × 10²³ exactly, by definition.",
+      "source": { "title": "Avogadro constant, Wikipedia", "url": "https://en.wikipedia.org/wiki/Avogadro_constant" },
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "water_molar_mass",
+      "name": "Mass of a mole of water",
+      "low": 18.015, "high": 18.015, "unit": "grams per mole",
+      "text": "A mole of water weighs about 18 grams",
+      "basis": "18.015 g/mol.",
+      "source": { "title": "Properties of water, Wikipedia", "url": "https://en.wikipedia.org/wiki/Properties_of_water" },
+      "checked": "2026-12-08"
+    }
+  ]
+}
